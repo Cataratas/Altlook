@@ -2,31 +2,35 @@
   "schemaVersion": 1,
   "id": "altlook",
   "version": "${version}",
-  "name": "AltLook",
-  "description": "",
-  "authors": ["Cataratas"],
+  "name": "Alt Look",
+  "description": "This is an example description! Tell everyone what your mod is about!",
+  "authors": [
+    "Me!"
+  ],
   "contact": {
-    "homepage": ""  },
-  "license": "MIT",
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
   "icon": "assets/altlook/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "org.me.altlook.fabric.AltlookFabric"
+      "com.altlook.fabric.AltlookFabric"
     ],
     "client": [
-      "org.me.altlook.fabric.client.AltlookFabricClient"
+      "com.altlook.fabric.client.AltlookFabricClient"
     ]
   },
   "mixins": [
     "altlook.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.17.2",
-    "minecraft": "~1.21.8",
-    "java": ">=21"
-    ,"architectury": ">=17.0.8"
-    ,"fabric-api": "*"
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "architectury": ">=21.1.11",
+    "fabric-api": "*"
   },
   "suggests": {
     "another-mod": "*"

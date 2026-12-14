@@ -1,36 +1,36 @@
 modLoader = "javafml"
-loaderVersion = "[2,)"
+loaderVersion = "[1,)"
 #issueTrackerURL = ""
-license = "MIT"
+license = "Insert License Here"
 
 [[mods]]
 modId = "altlook"
 version = "${version}"
-displayName = "AltLook"
-authors = "Cataratas"
+displayName = "Alt Look"
+authors = "Me!"
 description = '''
-
+This is an example description! Tell everyone what your mod is about!
 '''
 #logoFile = ""
 
 [[dependencies.altlook]]
 modId = "neoforge"
 type = "required"
-versionRange = "[21,)"
+versionRange = "[26.2.0,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.altlook]]
 modId = "minecraft"
 type = "required"
-versionRange = "[1.21.8,)"
+versionRange = "[26.2,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.altlook]]
 modId = "architectury"
 type = "required"
-versionRange = "[17.0.8,)"
+versionRange = "[21.1.11,)"
 ordering = "AFTER"
 side = "BOTH"
 
