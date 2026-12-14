@@ -12,7 +12,11 @@ public class KeyInputHandler {
         ClientTickEvent.CLIENT_POST.register(client -> {
             if (MY_KEY != null && MY_KEY.isDown()) {
                 getRotation(client);
-            } else {
+            }  else {
+                if (enabled) {
+                    Altlook.bendNeckBack = true;
+                    Altlook.lastFrameTime = System.nanoTime();
+                }
                 reset = true;
                 enabled = false;
             }
@@ -22,12 +26,13 @@ public class KeyInputHandler {
     private static void getRotation(Minecraft client) {
         if (client.player == null) return;
 
-        if (reset) {
+        if (reset && !Altlook.bendNeckBack) {
             Altlook.cameraYaw = client.player.getYRot();
             Altlook.cameraPitch = client.player.getXRot();
-            reset = false;
         }
 
+        reset = false;
+        Altlook.bendNeckBack = false;
         enabled = true;
     }
 }

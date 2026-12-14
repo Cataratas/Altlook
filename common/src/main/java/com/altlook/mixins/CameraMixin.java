@@ -16,9 +16,9 @@ public class CameraMixin {
     @Shadow private float yRot;
     @Final @Shadow private Quaternionf rotation;
 
-    @Inject(method = "alignWithEntity", at = @At("TAIL"))
+    @Inject(method = "alignWithEntity", at = @At("TAIL"), remap = false)
     private void altlookSetup(CallbackInfo ci) {
-        if (!Altlook.enabled) return;
+        if (!Altlook.updateAndShouldOverride(this.yRot, this.xRot)) return;
 
         this.yRot = (float) Altlook.cameraYaw;
         this.xRot = (float) Altlook.cameraPitch;
